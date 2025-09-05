@@ -25,6 +25,7 @@
   * [Loading Screen and Progress Tracker]
   * [Preferences]
   * [Handling Ontology Change Events]
+* [Working with counterexample and model generators]
 
 
 
@@ -61,3 +62,4 @@
 [LETHE abduction solver]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/LETHE-abduction-solver
 [CAPI abduction solver]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/CAPI-abduction-solver
 
+[Working with counterexample and model generators]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Working-with-counterexample-and-model-generators

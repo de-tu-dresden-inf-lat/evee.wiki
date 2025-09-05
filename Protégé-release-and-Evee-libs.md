@@ -22,7 +22,7 @@ The module `evee-libs-owlapi5` gives access to the following (all dependent on t
 - evee-elk-proof-extractor
 - evee-lethe-proof-extractor
 
-## Evee Protégé release
+### Evee Protégé release
 
 The sub-module `evee-protege-release` creates a zip-file as an artifact containing all jars of the sub-modules of `evee-protege`. The `pom.xml` of this module includes all sub-modules of `evee-protege` as a dependency. The `maven-assembly-plugin` is used to build the artifact and references the file `assembly.xml`, which contains the following important information:
 - The `includes` tag is used to specify which files to include in the resulting artifact. Since this tag is left empty, the `maven-assembly-plugin` will add all (transitive) dependencies of `evee-protege-release` to the artifact.

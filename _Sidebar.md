@@ -1,5 +1,6 @@
 * [Home]
 * [Compiling evee]
+* [Using Protege with evee]
 * [Testing]
 * [Evee Build Process]
   * [Evee parent pom.xml properties]
@@ -33,6 +34,8 @@
 [Home]: https://github.com/de-tu-dresden-inf-lat/evee/wiki//Home
 
 [Compiling evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Compiling-evee
+
+[Using Protege with evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Using-Protege-with-evee
 
 [Testing]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Testing
 

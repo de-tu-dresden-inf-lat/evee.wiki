@@ -1,4 +1,4 @@
-### Building Evee general information**
+### Building Evee general information
 
 Evee uses maven as its primary build tool. The Java version used is Java 8.
 
@@ -14,7 +14,7 @@ Some sub-modules of Evee contain code written in Scala. To compile these files, 
 
 ### Subpages
 
-The page [Evee parent pom.xml properties])(https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-parent-pom.xml-properties) contains information on global properties.
+The page [Evee parent pom.xml properties](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-parent-pom.xml-properties) contains information on global properties.
 
 The page [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) contains information on the project structure of Evee and dependencies not found on maven central.
 

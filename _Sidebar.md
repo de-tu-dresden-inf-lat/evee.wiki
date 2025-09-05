@@ -1,5 +1,6 @@
 * [Home]
 * [Compiling evee]
+* [Testing]
 * [Evee Build Process]
   * [Evee parent pom.xml properties]
   * [Project structure and dependencies]
@@ -32,6 +33,8 @@
 [Home]: https://github.com/de-tu-dresden-inf-lat/evee/wiki//Home
 
 [Compiling evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Compiling-evee
+
+[Testing]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Testing
 
 [Evee Build Process]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-Build-Process
 [Evee parent pom.xml properties]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-parent-pom.xml-properties

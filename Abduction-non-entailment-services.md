@@ -2,10 +2,10 @@ A non-entailment explanation service using abduction provides explanations for n
 
 Evee currently provides two non-entailment explanation services. The first one uses the abduction solver LETHE and is contained in the plugin `evee-protege-abduction-lethe`, the second one uses the FOL theorem prover SPASS and is contained in the plugin `evee-protege-abduction-capi`. Note that the service of the plugin `evee-protege-abduction-capi` relies on the external module `capi-java-component`, which is contained in the directory `lib` of Evee, since this module is currently not made public via maven.
 
-The page [Abstract Abduction Solver](Abduction-non-entailment-services/Abstract abduction solver) provides information on an abstract abduction solver class that can be extended by non-entailment explanation services using abduction.
+The page [Abstract Abduction Solver](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Abstract-abduction-solver) provides information on an abstract abduction solver class that can be extended by non-entailment explanation services using abduction.
 
-The page [Result manager and result display](Abduction-non-entailment-services/Result manager and result display) provides information on how the UI of the computed explanations is created.
+The page [Result manager and result display](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Result-manager-and-result-display) provides information on how the UI of the computed explanations is created.
 
-The page [LETHE abduction solver](Abduction-non-entailment-services/LETHE abduction solver) provides information on the non-entailment explanation service using abduction which relies on LETHE for its internal computation.
+The page [LETHE abduction solver](https://github.com/de-tu-dresden-inf-lat/evee/wiki/LETHE-abduction-solver) provides information on the non-entailment explanation service using abduction which relies on LETHE for its internal computation.
 
-The page [CAPI abduction solver](Abduction-non-entailment-services/CAPI abduction solver) provides information on the non-entailment explanation service using abduction which relies on the FOL theorem prover SPASS for its internal computation.
+The page [CAPI abduction solver](https://github.com/de-tu-dresden-inf-lat/evee/wiki/CAPI-abduction-solver) provides information on the non-entailment explanation service using abduction which relies on the FOL theorem prover SPASS for its internal computation.

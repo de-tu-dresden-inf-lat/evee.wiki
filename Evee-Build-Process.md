@@ -6,11 +6,11 @@ When first cloning the project, use `git clone https://github.com/de-tu-dresden-
 
 To compile Evee, use `mvn clean install` from the command line.
 
-To specify a build profile, use `mvn clean install -P <profileName>` from the command line (see the page [Profiles](Building Evee | Profiles) for further information).
+To specify a build profile, use `mvn clean install -P <profileName>` from the command line (see the page [Profiles](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Profiles) for further information).
 
 To compile Evee and run all available tests, use `mvn clean install -D skipTests=false` from the command line. The variable `skipTests` is defined in the `pom.xml` of the module 'evee' and inherited by all its sub-modules. The default value of this variable is `false`. The `maven-surefire-plugin` uses the value of this variable to determine whether tests should be run (note that tests are still compiled, even when `skipTests` is set to `true`).
 
-Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](Evee Build Process/Project structure and dependencies)). Alternatively, these submodules contain a `build.sbt` file for compilation directly via sbt.
+Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ). Alternatively, these submodules contain a `build.sbt` file for compilation directly via sbt.
 
 ### Subpages
 

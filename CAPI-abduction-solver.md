@@ -1,4 +1,4 @@
-***General***
+### General
 
 The class `CapiAbductionSolver` provides a non-entailment explanation service using abduction. Internally, the FOL theorem prover `SPASS` is used for the computation and the auxiliary library `capi-java-component` is used for pre- and post-processing. `CapiAbductionSolver` extends the class `AbstractAbductionSolver` and implements the interface `Supplier` to provide the required result streams. The abduction result that is saved to the internal caching mechanism is provided as a `List` containing `Solutions` (a class found in the `capi-java-component`). The caching is done via a map containing `OWLOntologies` as keys and objects of the class `AbductionCache<List<Solution>>` as values.
 
@@ -15,7 +15,7 @@ All files created during this process are saved to a temporary directory provide
 
 Note that `SPASS` is not part of the bundle `evee-protege-abduction-capi` and needs to be installed separately by the user. Further information on `SPASS` can be found [here](https://www.mpi-inf.mpg.de/departments/automation-of-logic/software/spass-workbench/classic-spass-theorem-prover "https://www.mpi-inf.mpg.de/departments/automation-of-logic/software/spass-workbench/classic-spass-theorem-prover"). The `capi-java-component`, which is required by the `CapiAbductionSolver`, is contained in Evee as a local repository in the directory `lib`. All neccessary files of `capi-java-component` are bundled into the plugin.
 
-***Preferences***
+### Preferences
 
 The capi abduction service comes with its own preferences UI, which is created by the class `CapiPreferencesUI`. As usual, this class extends Protégé class `OWLPreferencesPanel` and hooks into the extension point `de.tu_dresden.inf.lat.evee.nonEntailment_preferences` defined in `evee-protege-core`. The preferenes are:
 1. The path to the `SPASS executable`

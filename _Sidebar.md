@@ -18,6 +18,13 @@
   * [Result manager and result display]
   * [LETHE abduction solver]
   * [CAPI abduction solver]
+* [Non Entailment Explanation Services]
+  * [Non-Entailment View]
+  * [Plugin loaders and plugins]
+  * [Interfaces]
+  * [Loading Screen and Progress Tracker]
+  * [Preferences]
+  * [Handling Ontology Change Events]
 
 
 
@@ -39,6 +46,14 @@
 [Dynamic Proof Loading UI]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Dynamic-proof-loading-UI
 [Preferences manager]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Preferences-manager
 [Signature selection window]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Signature-selection-window
+
+[Non Entailment Explanation Services]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Non-Entailment-Explanation-Services
+[Non-Entailment View]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Non-Entailment-View
+[Plugin loaders and plugins]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Plugin-loaders-and-plugins
+[Interfaces]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Interfaces
+[Loading Screen and Progress Tracker]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Loading-Screen-and-Progress-Tracker
+[Preferences]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Preferences
+[Handling Ontology Change Events]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Handling-Ontology-Change-Events
 
 [Abduction non entailment services]: https://github.com/de-tu-dresden-inf-lat/evee/wiki//Abduction-non-entailment-services
 [Abstract Abduction Solver]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Abstract-abduction-solver

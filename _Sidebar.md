@@ -48,6 +48,7 @@
 [Profiles]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Profiles
 [Protégé release and Evee libs]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Prot%C3%A9g%C3%A9-release-and-Evee-libs
 [Protégé plugins]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Prot%C3%A9g%C3%A9-plugins
+[Release]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Release
 
 [Evee Protégé proof plugins]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-Prot%C3%A9g%C3%A9-proof-plugins
 [Extension points]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Extension-points

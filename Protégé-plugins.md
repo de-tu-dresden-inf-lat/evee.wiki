@@ -1,6 +1,6 @@
 ### General information
 
-Several plugins for the ontology editor [Protégé](https://protege.stanford.edu/) are part of Evee. These plugins are found in the sub-module `evee-protege` (see [Project structure and dependencies](Evee Build Process/Project structure and dependencies)).
+Several plugins for the ontology editor [Protégé](https://protege.stanford.edu/) are part of Evee. These plugins are found in the sub-module `evee-protege` (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies)).
 
 Protégé uses the OSGI framework. This framework allows for easy adding of new functionalities via plugins, but in the beginning it can be cumbersome to set up the build process. The Protégé wiki contains an overview on [how to create plugins](https://protegewiki.stanford.edu/wiki/PluginAnatomy).
 

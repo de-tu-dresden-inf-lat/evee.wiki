@@ -1,26 +1,18 @@
 ### Evee libs
 
-The module `evee-libs` and its sub-modules can be used as a shortcut to add all tools of Evee as a dependency to another project.
+The module `evee-libs` and its sub-modules can be used as a shortcut to add all tools of Evee as a single dependency to another project. I is available on maven central.
 
-The module `evee-libs-owlapi4` gives access to the following (all dependent on the `owlapi-distribtuion version 4.x.x`):
-- lat-scala-dl-tools
-- LETHE
+The module `evee-libs` gives access to the following (all dependent on the `OWL API 5`):
 - evee-data
-- evee-elimination-proofs-core
-- evee-elimination-proofs-fame
-- evee-elimination-proofs-lethe
+- evee-elimination-proofs-core_2.12
+- evee-elimination-proofs-fame_2.12
+- evee-elimination-proofs-lethe_2.12
 - evee-elk-proof-extractor
 - evee-lethe-proof-extractor
 - evee-small-model-generator
+- counterExampleProvider
+- evee-nemo-proof-extractor
 
-The module `evee-libs-owlapi5` gives access to the following (all dependent on the `owlapi-distribtuion version 5.x.x`):
-- lat-scala-dl-tools
-- LETHE
-- evee-data
-- evee-elimination-proofs-core
-- evee-elimination-proofs-lethe
-- evee-elk-proof-extractor
-- evee-lethe-proof-extractor
 
 ### Evee Protégé release
 

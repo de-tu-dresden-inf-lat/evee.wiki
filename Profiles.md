@@ -3,24 +3,16 @@
 Evee specifies the following maven build profiles:
 
 - `complete`: The default profile, which compiles all modules.
-- `owlapi4`: This profile compiles all modules except for `evee-protege` and its sub-modules. Only the owlapi4-version of each module will be compiled.
-- `owlapi5`: This profile compiles all modules except for `evee-protege` and its sub-modules. Only the owlapi5-version of each module will be compiled.
-- `protege`: This profile compiles all modules relevant for the protege-plugins. Essentially, this profile compiles the same modules as the profile `owlapi4` excluding the module `evee-libs-owlapi4` and including the modules `evee-protege` and `evee-protege-release`.
-- `pluginDev`: This profile compiles only the module evee-protege and its sub-modules.
 
-## Compilation of the profile `owlapi5`
+- `protege`: This profile compiles all modules relevant for the protege-plugins. Essentially, this profile compiles the same modules as the profile `complete` excluding the module `evee-libs` and including the modules `evee-protege` and `evee-protege-release`.
 
-The profile `owlapi5` re-uses the source code of the profile `owlapi4`. Compilation of this profile is done via a combination of several maven plugins:
+- `plugin`: This profile compiles only the module evee-protege and its sub-modules.
 
-### maven-compiler-plugin
-
-When using the profile `owlapi5`, this plugin is used to turn off compilation of all sub-modules of Evee except for the relevant `owlapi5 submodules`.
-
-This is done by defining the plugin in the `pom.xml` of the parent module `evee` and using the property-variable `skipCompilation` for the `configuration` tags `skipMain` (to skip compilation of main source files) and `skip` (to skip compilation of test source files). The default value of this variable is `false`. When using the profile `owlapi5`, this variable is changed to `true`, which turns off compilation of **all** sub-modules of Evee. The variable is then overwritten to `false` in the `owlapi5 sub-modules` of Evee. This enables compilation for only these specific sub-modules.
+- `sonartypeDeploy`: compiles all modules and publishes the modules that can be used as a library to maven central. This profile is executed by the github action `release`, which is triggered by a new github release. This profile can be run locally, but this is generally not intended. (For more information see our internal wiki)
 
 ### maven-source-plugin and maven-jar-plugin
 
-The `maven-source-plugin` and the `maven-jar-plugin` are used in the `owlapi4 sub-modules` to avoid duplication of code in the corresponding `owlapi5 sub-modules`.
+The `maven-source-plugin` and the `maven-jar-plugin` are used in the 
 
 The `maven-source-plugin` creates (up to) 2 jar files that contain all main source files and test source files. This is done via the goals `jar` and `test-jar`. These jar files are located in the directory `target` of the sub-module and have the classifiers `sources` and `test-sources` added to their names.
 

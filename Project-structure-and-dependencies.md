@@ -4,8 +4,6 @@ Evee has the following project structure
 
 - evee
    - evee-data
-      - evee-data-owlapi4
-      - evee-data-owlapi5
    - evee-elimination-proofs
       - evee-elimination-proofs-core-owlapi4
       - evee-elimination-proofs-core-owlapi5

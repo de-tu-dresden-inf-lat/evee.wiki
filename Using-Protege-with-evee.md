@@ -8,7 +8,7 @@
 |---------------------|
 | _Figure: Install evee plugins on windows_ |
 
-4. Load Protégé with example pizza ontology and proof using e.g. Elimination Proof (LETHE) as shown on [Figure: Proof Generation using evee](evee-proof).
+4. Open (or create) an ontology in Protégé and you are ready use EVEE. To generate proofs of an axiom klick the `?` icon next to an axiom and choose a proof generator e.g. Elimination Proof (LETHE) as shown on [Figure: Proof Generation using evee](evee-proof). To generate counter examples open the Tab `Missing Entailment Explanation` (Window > Tabs).
 
 | ![evee-proof](https://github.com/user-attachments/assets/badff0de-7c90-4dfd-b5a9-1ed417097ec4) |
 |---------------------|

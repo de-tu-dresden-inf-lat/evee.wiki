@@ -10,6 +10,8 @@ To compile Evee and run all available tests, use `mvn clean install -D skipTests
 
 Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ).
 
+All modules, except the protege plugins (`evee/evve-protege/*`), depend on the `OWL API 5`. The protege plugins are compiled with `OWL API 4`, because Protege uses `OWL API 4`. So effectively most of the code is build with `OWL API 5` but is executed with `OWL API 4` and so the code uses only parts of the OWL API that are the same in both versions (i.e. same method signature). This is a workaround until Protege supports OWL API 5.
+
 ### Subpages
 
 The page [Evee parent pom.xml properties](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-parent-pom.xml-properties) contains information on global properties.

@@ -1,8 +1,8 @@
-1. Install [Protégé](https://protege.stanford.edu/). Evee was developed for and tested with Protégé version 5.5.0.
+1. Install [Protégé](https://protege.stanford.edu/). Evee was developed for and tested with Protégé version 5.6.0.
 
 2. Install both the [protege-proof-explanation](https://github.com/liveontologies/protege-proof-explanation) plugin and the [proof utility library PULi](https://github.com/liveontologies/puli).
 
-3. Copy the .jar files from latest "release" of evee to the directory "plugins" of your local Protégé installation as shown on [Figure: Install evee plugins on windows](evee-running-windows) for using as-is. If you also compile evee, then copy each of the new jar files from target directories to the directory "plugins" of your local Protégé installation.
+3. Copy the .jar files from latest release of evee to the directory `plugins` of your local Protégé installation as shown on [Figure: Install evee plugins on windows](evee-running-windows) for using as-is. _OR_, if you compiled evee yourself, copy each of the new jar files from target directories to the directory `plugins` of your local Protégé installation.
 
 | ![evee-running-windows](https://github.com/user-attachments/assets/8b5a2ba4-df3f-43a4-93f3-3fe8582160d4) |
 |---------------------|

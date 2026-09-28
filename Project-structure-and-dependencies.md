@@ -36,5 +36,5 @@ Evee has the following project structure
 All dependencies are published on maven central, as well as all modules of Evee that can e used as a library.
 
 
-Below is a diagram depicting the project structure of Evee:
+Below is a diagram depicting the project structure of Evee (**OUTDATED**):
 ![EveeSubprojectDependencies drawio](https://github.com/user-attachments/assets/2489902b-4dc9-4c95-808c-ec9849d4ee81)

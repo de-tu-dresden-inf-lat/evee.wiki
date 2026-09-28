@@ -10,6 +10,7 @@
     * [Profiles]
     * [Protégé release and Evee libs]
     * [Protégé plugins]
+    * [Release]
   * [Evee Protégé proof plugins]
     * [Extension points]
     * [Proof services]

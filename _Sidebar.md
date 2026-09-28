@@ -34,8 +34,8 @@
 
 
 [Home]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Home
-[Using Evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/
-[Development]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/
+[Using Evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Using-Evee
+[Development]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Development
 
 [Compiling evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Compiling-evee
 [Using Protege with evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Using-Protege-with-evee

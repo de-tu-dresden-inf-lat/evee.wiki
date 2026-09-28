@@ -2,7 +2,7 @@
 * [Using Evee]
    * [Compiling evee]
    * [Using Protege with evee]
-*[Development]
+* [Development]
   * [Testing]
   * [Evee Build Process]
     * [Evee parent pom.xml properties]

@@ -29,7 +29,7 @@
     * [Loading Screen and Progress Tracker]
     * [Preferences]
     * [Handling Ontology Change Events]
- * [Working with counterexample and model generators]
+  * [Working with counterexample and model generators]
 
 
 

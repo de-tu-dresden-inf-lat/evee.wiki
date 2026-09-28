@@ -1,16 +1,14 @@
 ### Building Evee general information
 
-Evee uses maven as its primary build tool. The Java version used is Java 8.
+Evee uses maven as its primary build tool. The project consists of multiple modules, each of which is compiled into their own `.jar` file. The modules are declared in root `pom.xml` file and the build process for a module is specified in the respective `pom.xml` file of the module.
 
-When first cloning the project, use `git clone https://github.com/de-tu-dresden-inf-lat/evee --recurse-submodules` to clone the project and receive all its submodules. If the submodules have been updated, you can get the changes via the command `git submodule update --remote`.
-
-To compile Evee, use `mvn clean install` from the command line.
+To compile Evee, use `mvn clean install` from the command line. Executing this command in the root directory of evee builds all modules, running it in a submodule builds only the respective module (and dependencies).
 
 To specify a build profile, use `mvn clean install -P <profileName>` from the command line (see the page [Profiles](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Profiles) for further information).
 
 To compile Evee and run all available tests, use `mvn clean install -D skipTests=false` from the command line. The variable `skipTests` is defined in the `pom.xml` of the module 'evee' and inherited by all its sub-modules. The default value of this variable is `false`. The `maven-surefire-plugin` uses the value of this variable to determine whether tests should be run (note that tests are still compiled, even when `skipTests` is set to `true`).
 
-Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ). Alternatively, these submodules contain a `build.sbt` file for compilation directly via sbt.
+Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ).
 
 ### Subpages
 

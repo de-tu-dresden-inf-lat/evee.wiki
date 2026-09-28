@@ -2,7 +2,7 @@
 
 The module `evee-libs` and its sub-modules can be used as a shortcut to add all tools of Evee as a single dependency to another project. I is available on maven central.
 
-The module `evee-libs` contains the following (all dependent on the `OWL API 5`):
+The module `evee-libs` contains the following:
 - evee-data
 - evee-elimination-proofs-core_2.12
 - evee-elimination-proofs-fame_2.12

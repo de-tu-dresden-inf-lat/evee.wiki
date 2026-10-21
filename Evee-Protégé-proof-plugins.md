@@ -7,7 +7,7 @@ The Evee proof services have a dependency to the following plugins of Protégé:
 1. [`protege-proof-explanation`](https://github.com/liveontologies/protege-proof-explanation), which provides the extension points necessary for Protégé to access the Evee proof services.
 2. [`puli`](https://github.com/liveontologies/puli), which provides interfaces that the Evee proof services need to implement in order for the proofs to be displayed by Protégé.
 
-Evee provides 15 proof services in total, each as its own plugin. These plugins are bundled into the following 4 jars:
+Evee provides 15 proof services in total, each as its own plugin. These plugins are bundled into the following 5 jars:
 
 1. `evee-protege-elimination-proofs-fame`, providing the proof services:
    - "Elimination Proof (FAME)"
@@ -26,14 +26,14 @@ Evee provides 15 proof services in total, each as its own plugin. These plugins 
 4. `evee-protege-lethe-proof-extractor`, providing the following service:
    - "Detailed Proof (LETHE)"
 5. `evee-protege-nemo-proof-extractor`, providing the proof services:
-   - "NEMO Proof, based on ELK"
-   - "NEMO Proof, based on TEXTBOOK"
-   - "NEMO Proof, based on ENVELOPE"
+   - "ELK calculus proof (Nemo)"
+   - "ENVELOPE calculus proof (Nemo)"
+   - "TEXTBOOK calculus proof (Nemo)"
 
 Additionally, each of these jars contains another plugin providing a UI to adjust parameters of the proof services via the `Preferences` menu of Protégé. These preference plugins are:
 1. "Elimination Proof (FAME)"
 2. "Elimination Proof (LETHE)"
-3. "Optimized Elk Proof"
+3. "Optimized ELK Proof"
 4. "Detailed Proof (LETHE)"
 5. "Nemo Proof"
 

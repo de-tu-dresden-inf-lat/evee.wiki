@@ -1,6 +1,6 @@
 ## Setting up Protege with Evee
 
-1. Install [Protégé](https://protege.stanford.edu/). Evee was developed for and tested with Protégé version 5.6.0.
+1. Install [Protégé](https://protege.stanford.edu/). Evee was developed for and tested with Protégé version 5.6.9.
 
 2. Install both the [protege-proof-explanation](https://github.com/liveontologies/protege-proof-explanation) plugin and the [proof utility library PULi](https://github.com/liveontologies/puli).
 

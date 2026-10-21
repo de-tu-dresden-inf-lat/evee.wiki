@@ -9,10 +9,10 @@
 2. Install `Java 11` and `Maven`. If there are multiple java versions installed, select Java 11.
 
 
-3. Build evee with Maven. The compiled jars are placed in the `evee/_modulename_/target`, e.g. `evee/evee-protege/protege-core/target/`
+3. Build evee with Maven. The compiled jars are placed in the `evee/_modulename_/target`, e.g. `evee/evee-protege/evee-protege-core/target/`
 
    ```plaintext
    % mvn clean install
    ```
 
-**Note**: _Old local installations of "capi" and "lethe-\*" might case a problem while compiling. In this case please delete them from you local Maven repository_
+**Note**: _Old local installations of "capi" and "lethe-\*" might cause a problem while compiling. In this case please delete them from your local Maven repository_

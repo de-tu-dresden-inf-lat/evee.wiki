@@ -6,28 +6,26 @@ To compile Evee, use `mvn clean install` from the command line. Executing this c
 
 To specify a build profile, use `mvn clean install -P <profileName>` from the command line (see the page [Profiles](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Profiles) for further information).
 
-To compile Evee and run all available tests, use `mvn clean install -D skipTests=false` from the command line. The variable `skipTests` is defined in the `pom.xml` of the module 'evee' and inherited by all its sub-modules. The default value of this variable is `false`. The `maven-surefire-plugin` uses the value of this variable to determine whether tests should be run (note that tests are still compiled, even when `skipTests` is set to `true`).
+To compile Evee and run all available tests, use `mvn clean install -DskipTests=false` from the command line. The variable `skipTests` is defined in the `pom.xml` of the module 'evee' and inherited by all its sub-modules. The default value of this variable is `true`, i.e., tests are only run if `-DskipTests=false` is given explicitly. The `maven-surefire-plugin` uses the value of this variable to determine whether tests should be run (note that tests are still compiled, even when `skipTests` is set to `true`). See also the page [Testing](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Testing).
 
 ### maven-compiler-plugin
 As usual the `maven-compiler-plugin` is default plugin for compiling java code. Most the our modules are compiled with it (see below).
 
 ### maven-source-plugin and maven-jar-plugin
 
-The `maven-source-plugin` and the `maven-jar-plugin` are used in the 
+The `maven-source-plugin` creates (up to) 2 jar files that contain all main source files and test source files. This is done via the goals `jar-no-fork` and `test-jar-no-fork`. These jar files are located in the directory `target` of the sub-module and have the classifiers `sources` and `test-sources` added to their names.
 
-The `maven-source-plugin` creates (up to) 2 jar files that contain all main source files and test source files. This is done via the goals `jar` and `test-jar`. These jar files are located in the directory `target` of the sub-module and have the classifiers `sources` and `test-sources` added to their names.
+The `maven-jar-plugin` creates (up to) 2 jar files that contain all main resource files and test resource files. This is done via the goal `jar` and specifying the directory where the corresponding resources can be found. The generated jar files are located in the directory `target` of the sub-module and have the classifiers `main-resources` and `test-resources` added to their names.
 
-The `maven-jar-plugin creates` (up to) 2 jar files that contain all main resource files and test resource files. This is done via the goal `jar` and specifying the directory where the corresponding resources can be found. The generated jar files are located in the directory `target` of the sub-module and have the classifiers `main-resources` and `test-resources` added to their names.
-
-This is mainly used for publishing to maven (see [release?](https://github.com/de-tu-dresden-inf-lat/evee/wiki/.....)).
+This is mainly used for publishing to maven (see [Release](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Release)).
 
 ### maven-dependency-plugin
 
-The `maven-dependency-plugin` is used in `evee-protege-nemo-proof-extractor` to include necessary resources of dependencies into the final jar.
+The `maven-dependency-plugin` is used in `evee-protege-nemo-proof-extractor` to include necessary resources of dependencies into the final jar. It unpacks the `.rls` files from the jar of `evee-nemo-proof-extractor` during the `process-resources` phase. Because of this, `mvn test` (which stops before the `package` phase) fails in the root directory (see [Testing](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Testing)).
 
-### sbt-compile-maven-plugin
+### sbt-compiler-maven-plugin
 
-Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). When using this plugin the default compilation plugin `maven-compiler-plugin` is deactivated by setting `slkipMain` config property to true: 
+Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). In `evee-elimination-proofs`, the default compilation plugin `maven-compiler-plugin` is deactivated by setting the `skipMain` and `skip` config properties to true: 
 
 ```
      <plugin>
@@ -41,7 +39,7 @@ Some sub-modules of Evee contain code written in Scala. To compile these files, 
     </plugin>
 ```
 
-Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ).
+Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ). On the branch `concreteDomains`, this also applies to `evee-concrete-domains`, which deactivates the `maven-compiler-plugin` in the same way. In `evee-data`, the `maven-compiler-plugin` is not deactivated.
 
 ## OWL API Version
 

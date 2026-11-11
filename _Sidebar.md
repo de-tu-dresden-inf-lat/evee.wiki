@@ -2,6 +2,7 @@
 * [Using Evee]
    * [Compiling evee]
    * [Using Protege with evee]
+   * [Concrete domains]
 * [Development]
   * [Testing]
   * [Evee Build Process]
@@ -11,6 +12,7 @@
     * [Protégé release and Evee libs]
     * [Protégé plugins]
     * [Release]
+  * [Proof minimization]
   * [Evee Protégé proof plugins]
     * [Extension points]
     * [Proof services]
@@ -40,6 +42,7 @@
 
 [Compiling evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Compiling-evee
 [Using Protege with evee]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Using-Protege-with-evee
+[Concrete domains]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Concrete-domains
 
 [Testing]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Testing
 
@@ -51,6 +54,7 @@
 [Protégé plugins]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Prot%C3%A9g%C3%A9-plugins
 [Release]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Release
 
+[Proof minimization]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Proof-minimization
 [Evee Protégé proof plugins]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Evee-Prot%C3%A9g%C3%A9-proof-plugins
 [Extension points]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Extension-points
 [Proof services]: https://github.com/de-tu-dresden-inf-lat/evee/wiki/Proof-services

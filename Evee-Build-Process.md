@@ -39,7 +39,7 @@ Some sub-modules of Evee contain code written in Scala. To compile these files, 
     </plugin>
 ```
 
-Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ). On the branch `concreteDomains`, this also applies to `evee-concrete-domains`, which deactivates the `maven-compiler-plugin` in the same way. In `evee-data`, the `maven-compiler-plugin` is not deactivated.
+Currently, the sub-modules `evee-data` and `evee-elimination-proofs` are built using this plugin (see [Project structure and dependencies](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Project-structure-and-dependencies) ). This also applies to `evee-concrete-domains`, which deactivates the `maven-compiler-plugin` in the same way. In `evee-data`, the `maven-compiler-plugin` is not deactivated.
 
 ## OWL API Version
 

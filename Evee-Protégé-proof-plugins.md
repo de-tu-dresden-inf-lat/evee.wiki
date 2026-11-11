@@ -7,7 +7,7 @@ The Evee proof services have a dependency to the following plugins of Protégé:
 1. [`protege-proof-explanation`](https://github.com/liveontologies/protege-proof-explanation), which provides the extension points necessary for Protégé to access the Evee proof services.
 2. [`puli`](https://github.com/liveontologies/puli), which provides interfaces that the Evee proof services need to implement in order for the proofs to be displayed by Protégé.
 
-Evee provides 15 proof services in total, each as its own plugin. These plugins are bundled into the following 5 jars:
+Evee provides 18 proof services in total, each as its own plugin. These plugins are bundled into the following 6 jars:
 
 1. `evee-protege-elimination-proofs-fame`, providing the proof services:
    - "Elimination Proof (FAME)"
@@ -29,6 +29,12 @@ Evee provides 15 proof services in total, each as its own plugin. These plugins 
    - "ELK calculus proof (Nemo)"
    - "ENVELOPE calculus proof (Nemo)"
    - "TEXTBOOK calculus proof (Nemo)"
+6. `evee-protege-concrete-domain-reasoner`, providing the proof services:
+   - "PACER Proof, optimized for depth"
+   - "PACER Proof, optimized for size"
+   - "PACER Proof, optimized for weighted size"
+
+   This jar also adds the concrete domain reasoner PACER (p-admissible concrete domain EL reasoner) to Protégé, and the menu item **Tools → Set up concrete domain (PACER)...**; see [Concrete domains](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Concrete-domains). Its proof services are available only while PACER is the reasoner of the active ontology, and use the running reasoner.
 
 Additionally, each of these jars contains another plugin providing a UI to adjust parameters of the proof services via the `Preferences` menu of Protégé. These preference plugins are:
 1. "Elimination Proof (FAME)"
@@ -36,8 +42,9 @@ Additionally, each of these jars contains another plugin providing a UI to adjus
 3. "Optimized ELK Proof"
 4. "Detailed Proof (LETHE)"
 5. "Nemo Proof"
+6. "PACER Proof"
 
-They are contained in the respective jars 1.-5. mentioned above.
+They are contained in the respective jars 1.-6. mentioned above.
 
 The preferences plugins provide functionality to enable/disable each proof service and service-specific preferences that can be changed by the user.
 

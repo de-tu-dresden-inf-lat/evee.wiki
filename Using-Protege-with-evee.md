@@ -39,17 +39,9 @@ Then klick choose a counter example variant and klick `generate explanation`.
 <img width="1433" height="836" alt="Screenshot_2026-09-29_17-40-14" src="https://github.com/user-attachments/assets/6c85e491-8fd0-4aba-b54a-15909e1dc6fd" />
 
 
-## Using the concrete domain reasoner (WIP)
+## Using the concrete domain reasoner PACER
 
-the concrete domain reasoner is currently under development. You can check out an development version on the branch `concreteDomains`
-
-Annotate the ontology with annotation property `http://tu-dresden.de/inf/lat/evee/cd#concreteDomain` and one of the values `QDiff`, `QMult` or `QLinear`, depending on the concrete domain used.
-
-To add a constraint, add a new class and annotate it with annotation property `http://tu-dresden.de/inf/lat/evee/cd#constraint` and the string constraint as value.
-
-e.g.:
-
-<img width="1105" height="660" alt="Screenshot_2026-09-29_18-05-06" src="https://github.com/user-attachments/assets/60e95908-3b3b-4bdd-afd8-b8f0eb35b694" />
+PACER (p-admissible concrete domain EL reasoner) reasons with constraints on numerical values, e.g. "age > 17", and its proof services explain the results. How to write such ontologies and use PACER is described on the page [Concrete domains](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Concrete-domains).
 
 
 

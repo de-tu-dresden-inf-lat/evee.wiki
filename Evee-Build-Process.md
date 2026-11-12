@@ -19,10 +19,6 @@ The `maven-jar-plugin` creates (up to) 2 jar files that contain all main resourc
 
 This is mainly used for publishing to maven (see [Release](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Release)).
 
-### maven-dependency-plugin
-
-The `maven-dependency-plugin` is used in `evee-protege-nemo-proof-extractor` to include necessary resources of dependencies into the final jar. It unpacks the `.rls` files from the jar of `evee-nemo-proof-extractor` during the `process-resources` phase. Because of this, `mvn test` (which stops before the `package` phase) fails in the root directory (see [Testing](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Testing)).
-
 ### sbt-compiler-maven-plugin
 
 Some sub-modules of Evee contain code written in Scala. To compile these files, the `sbt-compiler-maven-plugin` is used. This plugin is defined in the `pom.xml` of the respective modules and utilizes the goals `compile` (to enable compilation of main sources) and `testCompile` (to enable compilation of test sources). In `evee-elimination-proofs`, the default compilation plugin `maven-compiler-plugin` is deactivated by setting the `skipMain` and `skip` config properties to true: 

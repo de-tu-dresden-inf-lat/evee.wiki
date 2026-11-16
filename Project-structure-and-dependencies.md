@@ -18,8 +18,8 @@ Evee has the following project structure
       - evee-protege-abduction-lethe
       - evee-protege-concrete-domain-reasoner
       - evee-protege-core
-      - evee-protege-counterexample-EL (artifactId: `evee-protege-counterexample-small-model`)
       - evee-protege-counterexample-ELKRelevant
+      - evee-protege-counterexample-small-model
       - evee-protege-elimination-proofs-fame
       - evee-protege-elimination-proofs-lethe
       - evee-protege-elk-proof-extractor

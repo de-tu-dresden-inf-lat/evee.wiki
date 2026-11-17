@@ -18,3 +18,9 @@ Tests are skipped by default (the property `skipTests` is set to `true` in the r
    % mvn -pl evee-data test -DskipTests=false
    % mvn -pl evee-elk-proof-extractor test -DskipTests=false -Dtest="DiscoveredElkBugsTests"
    ```
+
+**Tests that need Nemo.** The tests of `evee-nemo-proof-extractor` that run Nemo (`ProofTest`) need the path of the `nmo` binary; without it they are skipped. They were tested with Nemo 0.10.1.
+
+   ```plaintext
+   % mvn -pl evee-nemo-proof-extractor test -DskipTests=false -Dnemo.path=/path/to/nmo
+   ```

@@ -5,11 +5,13 @@ Many proof generators of Evee first compute a **derivation structure**: all infe
 `MinimalTreeProofGenerator` (in `evee-data`, package `de.tu_dresden.inf.lat.evee.proofs.proofGenerators`) wraps a proof generator, and returns the proof of the goal that is minimal for a given measure (by default the tree size), e.g.:
 
 ```java
-IProofGenerator<OWLAxiom, OWLOntology> generator = ...; // e.g. ELKProofGenerator
+IProofGenerator<OWLAxiom, OWLOntology> generator = ...; // e.g. ELKProofGenerator or NemoDerivationStructureGenerator
 MinimalTreeProofGenerator<OWLAxiom, OWLOntology> minimal = new MinimalTreeProofGenerator<>(generator, new DepthMeasure<>());
 minimal.setOntology(ontology);
 IProof<OWLAxiom> proof = minimal.getProof(axiom);
 ```
+
+In `evee-nemo-proof-extractor`, `NemoDerivationStructureGenerator` computes the derivation structure in one of the calculi of the Nemo rule files (`setCalculus`: ELK, envelope or textbook). For each goal it runs Nemo once, on the STAR module of the ontology for the goal's signature, with tracing rules that record every instance of the rules of the calculus, and translates all of them to OWL. `NemoProofGenerator` instead takes the single derivation from Nemo's own trace, which is faster but can only be minimized within that one derivation. Both generators need the path of the `nmo` binary (`setNemoExecPath`), and `cancel()` stops the running Nemo process. Nemo runs in a temporary directory, which is deleted afterwards; its output goes to the debug log, and its end into the exception if Nemo fails.
 
 The measures are *recursive* (`IRecursiveMeasure`): the value of a proof is computed from the values of the proofs of the premises of its last inference (`edgeValue`), starting with the axioms that have no inference (`leafValue`). They measure the proof as a tree, so an axiom that is used several times in the proof counts several times. For such measures, `MinimalProofExtractor` finds a minimal proof with a variant of Dijkstra's algorithm, in polynomial time in the size of the derivation structure.
 

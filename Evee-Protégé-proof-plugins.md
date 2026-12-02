@@ -7,7 +7,7 @@ The Evee proof services have a dependency to the following plugins of Protégé:
 1. [`protege-proof-explanation`](https://github.com/liveontologies/protege-proof-explanation), which provides the extension points necessary for Protégé to access the Evee proof services.
 2. [`puli`](https://github.com/liveontologies/puli), which provides interfaces that the Evee proof services need to implement in order for the proofs to be displayed by Protégé.
 
-Evee provides 18 proof services in total, each as its own plugin. These plugins are bundled into the following 6 jars:
+Evee provides 19 proof services in total, each as its own plugin. These plugins are bundled into the following 6 jars:
 
 1. `evee-protege-elimination-proofs-fame`, providing the proof services:
    - "Elimination Proof (FAME)"
@@ -29,6 +29,9 @@ Evee provides 18 proof services in total, each as its own plugin. These plugins 
    - "ELK calculus proof (Nemo)"
    - "ENVELOPE calculus proof (Nemo)"
    - "TEXTBOOK calculus proof (Nemo)"
+   - "HOFMANN calculus proof (Nemo)"
+
+   Each service uses one calculus of `evee-nemo-proof-extractor` (see [Proof minimization](https://github.com/de-tu-dresden-inf-lat/evee/wiki/Proof-minimization)) and needs Nemo (the `nmo` binary), whose path is set in the preferences "Nemo Proofs" or asked for at the first proof. In the same preferences, **Proof generation method** chooses for all four services: a proof optimized for size, depth or weighted size, minimal in the derivation structure of the goal (the default), or Nemo's trace, a single derivation, which is a little faster but may be larger. All services share one module extractor, which is created anew after every change of an ontology; on the full SNOMED CT this takes about 10 s.
 6. `evee-protege-concrete-domain-reasoner`, providing the proof services:
    - "PACER Proof, optimized for depth"
    - "PACER Proof, optimized for size"
@@ -41,7 +44,7 @@ Additionally, each of these jars contains another plugin providing a UI to adjus
 2. "Elimination Proof (LETHE)"
 3. "Optimized ELK Proof"
 4. "Detailed Proof (LETHE)"
-5. "Nemo Proof"
+5. "Nemo Proofs"
 6. "PACER Proof"
 
 They are contained in the respective jars 1.-6. mentioned above.

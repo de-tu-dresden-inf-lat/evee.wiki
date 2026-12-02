@@ -19,7 +19,7 @@ Tests are skipped by default (the property `skipTests` is set to `true` in the r
    % mvn -pl evee-elk-proof-extractor test -DskipTests=false -Dtest="DiscoveredElkBugsTests"
    ```
 
-**Tests that need Nemo.** The tests of `evee-nemo-proof-extractor` that run Nemo (`ProofTest`; `TracedProgramTest`, which also reads Nemo's exported facts into inferences; `ModuleTest`, whose proofs use only axioms of the goal's module; `DerivationStructureTest`, which compares the minimal proofs from the derivation structures with the traced proofs; `NemoPathTest`, which starts Nemo from a relative path; and `TempFilesTest`, which checks that no temporary files are left, also with a relative `java.io.tmpdir`) need the path of the `nmo` binary, absolute or relative to the working directory; without it they are skipped. They were tested with Nemo 0.10.1.
+**Tests that need Nemo.** The tests of `evee-nemo-proof-extractor` that run Nemo (`ProofTest`; `TracedProgramTest`, which also reads Nemo's exported facts into inferences; `ModuleTest`, whose proofs use only axioms of the goal's module; `EqualExpressionsTest`, which checks that equal class expressions get one null; `DerivationStructureTest`, which compares the minimal proofs from the derivation structures with the traced proofs; `NemoPathTest`, which starts Nemo from a relative path; and `TempFilesTest`, which checks that no temporary files are left, also with a relative `java.io.tmpdir`) need the path of the `nmo` binary, absolute or relative to the working directory; without it they are skipped. They were tested with Nemo 0.10.1.
 
    ```plaintext
    % mvn -pl evee-nemo-proof-extractor test -DskipTests=false -Dnemo.path=/path/to/nmo

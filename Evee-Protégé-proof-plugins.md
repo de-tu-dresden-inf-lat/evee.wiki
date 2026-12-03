@@ -19,6 +19,8 @@ Evee provides 19 proof services in total, each as its own plugin. These plugins 
    - "Elimination Proof, optimized for size (LETHE)"
    - "Elimination Proof, optimized for eliminated names (LETHE)"
    - "Elimination Proof, optimized for weighted size (LETHE)"
+
+   The elimination proofs use only the axioms of the ontology and its imports that are in ALC (FAME) or ALCH (LETHE).
 3. `evee-protege-elk-proof-extractor`, providing the proof services:
    - "ELK Proof, optimized for depth"
    - "ELK Proof, optimized for size"

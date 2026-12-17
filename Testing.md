@@ -1,5 +1,7 @@
 Tests are skipped by default (the property `skipTests` is set to `true` in the root `pom.xml`). To run them, add `-DskipTests=false`.
 
+All tests use JUnit 5 (`junit-jupiter`), which every module inherits from the root `pom.xml`. Maven does not run JUnit 4 tests (`org.junit.Test`) and does not report them as skipped, so new tests have to use `org.junit.jupiter.api.Test`.
+
 **Running all tests.**
 
    ```plaintext

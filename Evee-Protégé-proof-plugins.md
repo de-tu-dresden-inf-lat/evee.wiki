@@ -27,6 +27,8 @@ Evee provides 19 proof services in total, each as its own plugin. These plugins 
    - "ELK Proof, optimized for weighted size"
 4. `evee-protege-lethe-proof-extractor`, providing the following service:
    - "Detailed Proof (LETHE)"
+
+   The proof is translated from the inferences that LETHE 0.8.1 logs during forgetting. When LETHE replaces several definers in a clause by one definer for their conjunction, it logs wrong premises for this step, or nothing. `LetheProofGenerator` therefore ignores these log entries and adds the correct step itself, under the rule name "normalize".
 5. `evee-protege-nemo-proof-extractor`, providing the proof services:
    - "ELK calculus proof (Nemo)"
    - "ENVELOPE calculus proof (Nemo)"
